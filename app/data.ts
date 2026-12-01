@@ -13,6 +13,13 @@ export const profile = {
   resume: "/Sohan_Naik_Resume.pdf",
 };
 
+// Shown in the card beside your name at the top of the page.
+export const snapshot: { label: string; value: string; detail: string }[] = [
+  { label: "Currently", value: "PwC India", detail: "Experienced Senior Consultant, People & Organisation" },
+  { label: "Previously", value: "KPMG · Darwinbox · Courseplay", detail: "HR technology consulting and product" },
+  { label: "Education", value: "Executive MBA, Masters' Union", detail: "2026 · Best Startup Award" },
+];
+
 export const stats: { value: string; label: string }[] = [
   { value: "8+", label: "years in HR consulting & HR-tech" },
   { value: "18+", label: "HRMS implementations delivered" },
@@ -39,9 +46,18 @@ export const featured = {
   tags: ["Conversational AI", "HR workflows", "Slack / Teams", "Product"],
 };
 
-export const work: { title: string; client: string; result: string; tags: string[] }[] = [
+export const work: {
+  title: string;
+  client: string;
+  metric: string;
+  metricLabel: string;
+  result: string;
+  tags: string[];
+}[] = [
   {
     title: "GCC set-up & GenAI hiring",
+    metric: "60%",
+    metricLabel: "less candidate screening time",
     client: "Leading manufacturing client · PwC",
     result:
       "Re-engineered 12 hire-to-retire processes and defined the GCC operating model, service catalogue, SLAs and governance. Drove a GenAI touchless hiring platform: screening time down 60%, recruiter productivity up 50%.",
@@ -49,6 +65,8 @@ export const work: { title: string; client: string; result: string; tags: string
   },
   {
     title: "Learning transformation",
+    metric: "20%",
+    metricLabel: "shorter L&D cycle time",
     client: "Oil & gas major, ~51% market share · PwC",
     result:
       "Optimised the L&D process framework from needs analysis to LMS workflows, cutting cycle time by 20%. Ran impact assessment, communications and adoption for 1,800 employees across 5 locations.",
@@ -56,6 +74,8 @@ export const work: { title: string; client: string; result: string; tags: string
   },
   {
     title: "Organisation restructuring",
+    metric: "25",
+    metricLabel: "positions rationalised",
     client: "Semi-government enterprises · KPMG",
     result:
       "Redesigned org structure, spans & layers and role architecture; rationalised 25 positions and aligned grading and reporting lines to mandate and strategy.",
@@ -63,6 +83,8 @@ export const work: { title: string; client: string; result: string; tags: string
   },
   {
     title: "HRMS implementations",
+    metric: "18",
+    metricLabel: "full-suite go-lives",
     client: "18 clients · Darwinbox",
     result:
       "Full-suite HRMS across NGO, fintech, insurance, pharma and manufacturing — requirements to go-live. Cut manual intervention by 60% and enabled a 30% manpower reduction.",
