@@ -4,6 +4,8 @@ export const profile = {
   name: "Sohan Naik",
   role: "HR Tech & Transformation Consultant",
   headline: "Executive MBA, Masters' Union · Best Startup Award Winner",
+  heroLead: "I question how HR works — then",
+  heroAccent: "rebuild it.",
   tagline:
     "I help organisations redesign how HR works — operating models, org structures, learning and the technology that runs them.",
   location: "Mumbai, India",
