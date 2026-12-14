@@ -11,6 +11,7 @@ import {
   certifications,
   languages,
   awards,
+  traits,
 } from "./data";
 
 function Section({
@@ -47,6 +48,7 @@ export default function Home() {
           </a>
           <nav className="nav-links">
             <a href="#about">About</a>
+            <a href="#traits">Approach</a>
             <a href="#work">Work</a>
             <a href="#experience">Experience</a>
             <a href="#skills">Expertise</a>
@@ -115,7 +117,32 @@ export default function Home() {
           </div>
         </Section>
 
-        <Section id="work" index="02" label="Selected work">
+        <Section id="traits" index="02" label="How I think">
+          <div className="prose">
+            <p className="prose-lead">{traits.lead}</p>
+          </div>
+          <div className="cases traits">
+            {traits.items.map((t) => (
+              <article key={t.title} className="case">
+                <h3>{t.title}</h3>
+                <p className="case-text">{t.text}</p>
+              </article>
+            ))}
+          </div>
+
+          <h4 className="sub-label">In practice</h4>
+          <ul className="qualities">
+            {traits.qualities.map((q) => (
+              <li key={q.title}>
+                <strong>{q.title}</strong>
+                <p>{q.text}</p>
+                <span>{q.proof}</span>
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        <Section id="work" index="03" label="Selected work">
           <article className="featured">
             <div className="featured-head">
               <span className="badge">★ {featured.award}</span>
@@ -157,7 +184,7 @@ export default function Home() {
           </div>
         </Section>
 
-        <Section id="experience" index="03" label="Experience">
+        <Section id="experience" index="04" label="Experience">
           <ol className="roles">
             {experience.map((e) => (
               <li key={e.title + e.org} className="role">
@@ -191,7 +218,7 @@ export default function Home() {
           </ul>
         </Section>
 
-        <Section id="skills" index="04" label="Expertise">
+        <Section id="skills" index="05" label="Expertise">
           <div className="expertise">
             {skills.map((s) => (
               <div key={s.group} className="expertise-col">

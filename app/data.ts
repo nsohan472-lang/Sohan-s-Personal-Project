@@ -197,3 +197,49 @@ export const awards: { name: string; from: string }[] = [
   { name: "Promising Employee of the Year", from: "Darwinbox" },
   { name: "Employee of the Month", from: "Zycus & Courseplay" },
 ];
+
+// "How I think" section — personality traits.
+export const traits: {
+  lead: string;
+  items: { title: string; text: string }[];
+  qualities: { title: string; text: string; proof: string }[];
+} = {
+  lead: "I'm at my best where curiosity meets a healthy disregard for “that's how it's always been done.”",
+  items: [
+    {
+      title: "Curious by default",
+      text: "I started in telecom engineering, moved into procurement SaaS, implemented HR systems, built products, consulted for some of India's largest enterprises, and co-founded an AI startup. That path wasn't planned. I kept following the question “how does this actually work?” one layer deeper. I learn a domain by taking it apart, so I can talk to the CHRO about the process and to the engineer about the product.",
+    },
+    {
+      title: "A constructive rebel",
+      text: "I don't accept a process just because it exists. Most of my best work started by questioning something everyone had accepted: twelve hire-to-retire processes rebuilt from scratch, org structures redrawn, manual HR work that disappeared because we asked why it existed at all. I left the safety of a big-firm role to build Workwise because I believed HR work shouldn't need another portal. I challenge the default, but I always come back with a better alternative, not just an objection.",
+    },
+  ],
+  qualities: [
+    {
+      title: "Fast learner across fields",
+      text: "I get up to speed in a new domain quickly, because I learn by taking things apart.",
+      proof: "Six roles across engineering, SaaS, HR tech, product and consulting in 8+ years.",
+    },
+    {
+      title: "Works on both sides",
+      text: "I can talk to the HR leader about the process and to the engineer about the product.",
+      proof: "Darwinbox implementation, product manager at Courseplay, Darwinbox expert lead at KPMG.",
+    },
+    {
+      title: "Builder",
+      text: "Understanding something isn't enough. I like to make the thing.",
+      proof: "Built the newsfeed, forum and chatbot at Courseplay, and the first version of Workwise.",
+    },
+    {
+      title: "Gets to the root cause",
+      text: "I keep asking why until I reach the real problem, not the symptom.",
+      proof: "Fit-gap analysis, needs analysis and end-to-end process redesign.",
+    },
+    {
+      title: "Brings people along with change",
+      text: "Questioning the old way only matters if people adopt the new one.",
+      proof: "Led change and adoption for 1,800 employees across 5 locations.",
+    },
+  ],
+};

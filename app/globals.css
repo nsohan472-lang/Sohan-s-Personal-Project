@@ -256,3 +256,12 @@ h1, h2, h3 { font-family: var(--font-serif, Georgia, serif); color: var(--ink); 
   .contact { padding: 80px 0; }
   .footer-inner { flex-direction: column; gap: 4px; }
 }
+.traits { margin-top: 32px; }
+.traits + .sub-label { margin-top: 48px; }
+.qualities { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 32px; margin-top: 16px; }
+.qualities li { display: flex; flex-direction: column; gap: 6px; padding-top: 16px; border-top: 1px solid var(--line); }
+.qualities strong { font-family: var(--font-serif, Georgia, serif); font-size: 1.1rem; }
+.qualities p { color: var(--ink); font-size: 0.95rem; }
+.qualities span { color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 960px) { .qualities { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 680px) { .qualities { grid-template-columns: 1fr; } }
